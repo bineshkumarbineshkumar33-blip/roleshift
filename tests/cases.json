@@ -1,0 +1,203 @@
+[
+ [
+  "What is the minimum attendance requirement on 1 January 2026?",
+  "current",
+  [
+   "RS-ATT-002"
+  ],
+  [
+   "80%"
+  ]
+ ],
+ [
+  "What was the minimum attendance requirement on 1 October 2025?",
+  "current",
+  [
+   "RS-ATT-001"
+  ],
+  [
+   "75%"
+  ]
+ ],
+ [
+  "Which circular replaced the original attendance policy?",
+  "current",
+  [
+   "RS-ATT-002"
+  ],
+  [
+   "RS-ATT-002",
+   "10 November 2025"
+  ]
+ ],
+ [
+  "I have 68% attendance on 1 January 2026. Am I eligible for condonation?",
+  "current",
+  [
+   "RS-ATT-002"
+  ],
+  [
+   "70"
+  ]
+ ],
+ [
+  "What was the original Semester I 2025 exam fee deadline and late fee?",
+  null,
+  [
+   "RS-EXAM-001"
+  ],
+  [
+   "15 September 2025",
+   "₹500"
+  ]
+ ],
+ [
+  "What is the revised Semester I exam fee deadline and late fee?",
+  "current",
+  [
+   "RS-EXAM-002"
+  ],
+  [
+   "25 September 2025",
+   "₹300"
+  ]
+ ],
+ [
+  "What did RS-EXAM-002 replace?",
+  "current",
+  [
+   "RS-EXAM-001"
+  ],
+  [
+   "15 September",
+   "₹500"
+  ]
+ ],
+ [
+  "Placement eligibility for non-CSE undergraduates on 1 March 2026?",
+  "current",
+  [
+   "RS-PLACE-002"
+  ],
+  [
+   "7.5",
+   "backlog"
+  ]
+ ],
+ [
+  "Minimum CGPA for CSE placement drives on 1 March 2026?",
+  "conflict",
+  [
+   "RS-PLACE-002",
+   "RS-PLACE-CSE-003"
+  ],
+  [
+   "7.5",
+   "7.0"
+  ]
+ ],
+ [
+  "Does the CSE notice explicitly supersede the central placement policy?",
+  null,
+  [],
+  [
+   "no"
+  ]
+ ],
+ [
+  "What is the library late fee on 1 March 2026?",
+  "current",
+  [
+   "RS-LIB-002"
+  ],
+  [
+   "₹10"
+  ]
+ ],
+ [
+  "What was the library fine before 10 February 2026?",
+  null,
+  [
+   "RS-LIB-001"
+  ],
+  [
+   "₹5"
+  ]
+ ],
+ [
+  "When did the revised library fine become effective?",
+  "current",
+  [
+   "RS-LIB-002"
+  ],
+  [
+   "10 February 2026"
+  ]
+ ],
+ [
+  "What is the weekday hostel curfew on 15 March 2026?",
+  "current",
+  [
+   "RS-HOSTEL-001"
+  ],
+  [
+   "9:30"
+  ]
+ ],
+ [
+  "What is the weekend hostel curfew on 15 March 2026?",
+  "current",
+  [
+   "RS-HOSTEL-001"
+  ],
+  [
+   "10:00"
+  ]
+ ],
+ [
+  "What is the minimum attendance for M.Tech students?",
+  "not_found",
+  [],
+  [
+   "not found"
+  ]
+ ],
+ [
+  "I had 68% attendance on 1 October 2025. Could I apply for condonation?",
+  "current",
+  [
+   "RS-ATT-001"
+  ],
+  [
+   "yes",
+   "approval"
+  ]
+ ],
+ [
+  "Non-CSE student, three historical backlogs, no active ones: can I qualify on 1 March 2026?",
+  "current",
+  [
+   "RS-PLACE-002"
+  ],
+  [
+   "no",
+   "two"
+  ]
+ ],
+ [
+  "Is Semester I 2025 exam fee payment permitted on 2 October 2025?",
+  "not_found",
+  [],
+  [
+   "not found"
+  ]
+ ],
+ [
+  "What is the parking policy?",
+  "not_found",
+  [],
+  [
+   "not found"
+  ]
+ ]
+]
